@@ -1,0 +1,63 @@
+
+MEDICAL TOPIC: HYPERTENSION
+
+SOURCE: General medical educational information
+PURPOSE: Basic medical knowledge for MediBot AI
+
+WHAT IS HYPERTENSION?
+
+Hypertension, also known as high blood pressure, is a condition in which the pressure of blood against the walls of the arteries remains consistently higher than normal.
+
+Blood pressure is measured using two numbers:
+- Systolic pressure: Pressure when the heart beats.
+- Diastolic pressure: Pressure when the heart rests between beats.
+
+COMMON SYMPTOMS
+
+High blood pressure often has no noticeable symptoms.
+
+Some people with very high blood pressure may experience:
+- Headache
+- Dizziness
+- Blurred vision
+- Chest discomfort
+
+Symptoms alone cannot confirm hypertension.
+
+RISK FACTORS
+
+Factors that can increase the risk of hypertension include:
+- High salt intake
+- Physical inactivity
+- Excess body weight
+- Smoking
+- Excessive alcohol consumption
+- Family history
+- Increasing age
+
+DIAGNOSIS
+
+Hypertension is diagnosed through blood pressure measurements.
+
+A healthcare professional may recommend repeated measurements on different occasions or home or ambulatory monitoring.
+
+A single high reading does not always confirm hypertension.
+
+PREVENTION AND MANAGEMENT
+
+Healthy lifestyle habits can help prevent or manage high blood pressure:
+- Reduce salt intake.
+- Exercise regularly.
+- Maintain a healthy body weight.
+- Eat a balanced diet.
+- Avoid smoking.
+- Limit alcohol consumption.
+- Follow medical advice.
+
+MEDICAL SAFETY
+
+MediBot AI must not diagnose hypertension.
+
+People should consult qualified healthcare professionals for blood pressure evaluation and treatment advice.
+
+Severe chest pain, difficulty breathing, or other signs of a medical emergency require immediate emergency care.

@@ -1,0 +1,92 @@
+
+MEDICAL TOPIC: DIABETES
+
+SOURCE: General educational information
+PURPOSE: Basic medical knowledge for MediBot AI
+
+WHAT IS DIABETES?
+
+Diabetes is a chronic health condition that affects how the body
+regulates blood glucose (blood sugar).
+
+Insulin is a hormone produced by the pancreas. It helps glucose
+move from the bloodstream into the body's cells for energy.
+
+When the body does not produce enough insulin or cannot use
+insulin effectively, blood glucose levels can become too high.
+
+MAIN TYPES OF DIABETES
+
+1. TYPE 1 DIABETES
+
+Type 1 diabetes is an autoimmune condition. The immune system
+attacks the insulin-producing cells in the pancreas.
+
+People with Type 1 diabetes need insulin treatment.
+
+2. TYPE 2 DIABETES
+
+Type 2 diabetes occurs when the body does not use insulin
+effectively or cannot produce enough insulin.
+
+Risk factors include genetics, age, excess body weight,
+physical inactivity, and other biological factors.
+
+3. GESTATIONAL DIABETES
+
+Gestational diabetes develops during pregnancy.
+
+It requires medical monitoring because it can affect both
+the pregnant person and the baby.
+
+COMMON SYMPTOMS
+
+- Frequent urination
+- Increased thirst
+- Increased hunger
+- Unexplained weight loss
+- Fatigue
+- Blurred vision
+
+Some people may have no noticeable symptoms.
+
+DIAGNOSIS
+
+Diabetes is diagnosed using appropriate blood glucose tests,
+such as fasting plasma glucose, HbA1c, or an oral glucose
+tolerance test.
+
+Symptoms alone cannot confirm diabetes.
+
+GENERAL MANAGEMENT
+
+- Follow a balanced eating pattern.
+- Maintain regular physical activity.
+- Monitor blood glucose as advised by a healthcare professional.
+- Attend regular medical checkups.
+- Follow an individualized treatment plan.
+
+IMPORTANT MEDICAL SAFETY
+
+MediBot AI must never diagnose diabetes or prescribe medication.
+
+Users should consult qualified healthcare professionals
+for diagnosis and treatment.
+
+SOURCE VERIFICATION
+
+This is an introductory educational document, not a verified
+clinical guideline. Medical claims should be checked against
+trusted sources such as WHO, CDC, or other authoritative
+medical guidelines before clinical use.
+
+OFFICIAL REFERENCE
+
+Organization: World Health Organization (WHO)
+Document: Diabetes Fact Sheet
+URL: https://www.who.int/news-room/fact-sheets/detail/diabetes
+Published/updated: 11 November 2026
+Accessed: 20 November 2026
+
+Note: This document should be reviewed against the
+official WHO reference before being used for answers.

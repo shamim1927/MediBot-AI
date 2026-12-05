@@ -1,0 +1,64 @@
+MEDICAL TOPIC: ASTHMA
+
+SOURCE: General medical educational information
+
+PURPOSE: Basic medical knowledge for MediBot AI
+
+WHAT IS ASTHMA?
+
+Asthma is a chronic condition that affects the airways in the lungs. In people with asthma, the airways can become inflamed and narrowed, making breathing difficult.
+
+COMMON SYMPTOMS
+
+- Coughing
+- Wheezing (a whistling sound when breathing)
+- Shortness of breath
+- Chest tightness
+
+Symptoms may vary between individuals and can become worse at certain times.
+
+TRIGGERS
+
+Asthma symptoms can be triggered by:
+
+- Dust and dust mites
+- Pollen
+- Smoke
+- Air pollution
+- Respiratory infections
+- Physical activity
+- Cold air
+
+DIAGNOSIS
+
+Asthma diagnosis involves medical evaluation, including a review of symptoms and medical history.
+
+A healthcare professional may use lung function tests, such as spirometry, to help assess breathing.
+
+MANAGEMENT
+
+Asthma management may include:
+
+- Following an individualized asthma action plan.
+- Avoiding known asthma triggers where possible.
+- Monitoring symptoms.
+- Using prescribed asthma medicines as directed by a healthcare professional.
+- Attending regular medical checkups.
+
+MEDICAL SAFETY
+
+MediBot AI must not diagnose asthma or prescribe medication.
+
+Severe difficulty breathing, inability to speak normally because of breathlessness, or rapidly worsening breathing requires immediate emergency medical attention.
+
+SOURCE VERIFICATION
+
+This is introductory educational information, not a verified clinical guideline. Medical claims should be checked against authoritative medical references before clinical use.
+
+OFFICIAL REFERENCE
+
+Organization: World Health Organization (WHO)
+
+Document: Asthma Fact Sheet
+
+URL: https://www.who.int/news-room/fact-sheets/detail/asthma
